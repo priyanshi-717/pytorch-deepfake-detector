@@ -1,5 +1,6 @@
 
 import streamlit as st
+from pathlib import Path
 import torch
 import torch.nn as nn
 
@@ -26,9 +27,12 @@ DEVICE = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
 )
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
 MODEL_PATH = (
-    "/content/deepfake_detector_app/models/"
-    "deepfake_detector_final.pth"
+    PROJECT_ROOT
+    / "models"
+    / "deepfake_detector_final.pth"
 )
 
 

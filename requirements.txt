@@ -1,7 +1,5 @@
+streamlit
 torch
 torchvision
-streamlit
-numpy
 pillow
-scikit-learn
-matplotlib
+numpy
