@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Deepfake Detector Using PyTorch
 
 An image-based deepfake detection system built using PyTorch and
@@ -130,3 +131,7 @@ Future Improvements
 Priyanshi Patel
 
 Electronics and Communication Engineering
+=======
+# pytorch-deepfake-detector
+Deepfake image detection using PyTorch and pretrained EfficientNet-B0
+>>>>>>> origin/main
